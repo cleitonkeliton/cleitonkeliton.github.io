@@ -10,7 +10,7 @@ Site pessoal com apresentação, habilidades, projetos e currículo.
 
 - Apresentação e "Sobre mim" alinhados ao currículo
 - Experiência profissional, formação acadêmica, cursos e certificações e idiomas
-- Competências do currículo, com destaque para a stack .NET, e projetos profissionais
+- Competências do currículo, com destaque para a stack .NET, e projetos com código no GitHub e site no ar
 - Currículo em PDF para visualizar ou baixar
 - Dados de contato (e-mail, WhatsApp, LinkedIn, GitHub, localização) e formulário enviado pelo [Formspree](https://formspree.io)
 - Tema claro e escuro: segue o sistema operacional até o visitante escolher, e a escolha fica salva

@@ -787,7 +787,7 @@ main h2::after {
   margin: 0 auto;
 }
 
-/* Cartões em coluna: as etiquetas de tecnologia ficam sempre no rodapé, alinhadas entre os cards */
+/* Cartões em coluna (o conteúdo cresce; o rodapé fica na base) */
 .project-card {
   display: flex;
   flex-direction: column;
@@ -837,12 +837,38 @@ main h2::after {
   text-transform: uppercase;
 }
 
+/* Símbolo decorativo ocupando o espaço livre do card (card da ValDev) */
+.project-visual {
+  display: grid;
+  flex: 1;
+  place-items: center;
+  min-height: 6rem;
+  color: var(--heading);
+}
+
+.valdev-mark {
+  width: 5.5rem;
+  height: 4.1rem;
+}
+
+/* Rodapé do card (etiquetas + botão) preso na base: botões alinhados entre os cards */
+.project-footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-top: auto;
+  padding-top: var(--space-sm);
+}
+
+.project-footer .btn {
+  width: 100%;
+}
+
 .tech-list {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-sm);
-  margin-top: auto;
-  padding: var(--space-sm) 0 0;
+  padding: 0;
   list-style: none;
 }
 

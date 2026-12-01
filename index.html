@@ -41,8 +41,8 @@
     })();
   </script>
   <!-- O "?v=" muda a cada publicação para o navegador não misturar HTML novo com CSS/JS antigos em cache -->
-  <link rel="stylesheet" href="style.css?v=202612011734">
-  <script src="script.js?v=202612011734" defer></script>
+  <link rel="stylesheet" href="style.css?v=202612011815">
+  <script src="script.js?v=202612011815" defer></script>
 </head>
 <body>
   <svg class="icon-sprite" aria-hidden="true" focusable="false">
@@ -59,6 +59,8 @@
     <symbol id="icon-graduation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6"/></symbol>
     <symbol id="icon-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M8.6 13.4 7 21l5-3 5 3-1.6-7.6"/></symbol>
     <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="icon-valdev" viewBox="0 0 251 186" fill="none" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"><path d="M18 18 L80 168 L143 18" stroke="currentColor"/><path d="M233 18 L168 168" stroke="#22d3ee"/></symbol>
     <symbol id="icon-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
   </svg>
 
@@ -262,53 +264,59 @@
       </div>
     </section>
 
-    <!-- Seção Projetos (trabalhos profissionais descritos no currículo) -->
+    <!-- Seção Projetos (com código no GitHub ou site no ar) -->
     <section id="projects" class="projects" data-reveal="up">
       <h2>Projetos</h2>
-      <p class="section-lead">Projetos profissionais em .NET, desenvolvidos na ETI Soluções e como freelancer.</p>
+      <p class="section-lead">Projetos com código no GitHub e site no ar.</p>
       <div class="projects-grid">
 
         <article class="project-card">
           <div class="project-info">
-            <p class="project-kind">ETI Soluções</p>
-            <h3>Plataforma interna</h3>
-            <p>Plataforma para uma equipe de 21 colaboradores, com perfis de acesso por cargo, passagem de plantão automatizada com relatório e monitoramento dos processos, bases de conhecimento padronizadas e comunicação centralizada entre as equipes.</p>
-            <ul class="tech-list" role="list">
-              <li class="tech">ASP.NET Core (.NET 10)</li>
-              <li class="tech">Entity Framework Core</li>
-              <li class="tech">MySQL</li>
-              <li class="tech">React</li>
-              <li class="tech">Docker</li>
-              <li class="tech">NUnit</li>
-            </ul>
+            <p class="project-kind">C# · ASP.NET Core 10</p>
+            <h3>Base de conhecimento CSTIC</h3>
+            <p>Aplicação web para técnicos criarem Procedimentos Operacionais Padrão (POPs) e enviarem para validação do administrador, com numeração e versão automáticas, histórico das versões e geração do documento Word (.docx) a partir do modelo oficial.</p>
+            <div class="project-footer">
+              <ul class="tech-list" role="list">
+                <li class="tech">C#</li>
+                <li class="tech">ASP.NET Core 10</li>
+                <li class="tech">Razor Pages</li>
+                <li class="tech">Entity Framework Core</li>
+                <li class="tech">SQLite</li>
+                <li class="tech">Docker</li>
+              </ul>
+              <a href="https://github.com/cleitonkeliton/Testes/tree/main/cstic-base-conhecimento" class="btn btn-secondary btn-github" target="_blank" rel="noopener">Ver código<span class="sr-only"> do projeto Base de conhecimento CSTIC</span></a>
+            </div>
           </div>
         </article>
 
         <article class="project-card">
           <div class="project-info">
-            <p class="project-kind">Freelancer (PJ)</p>
-            <h3>E-commerce para lojas de roupas e barbearias</h3>
-            <p>Lojas virtuais com carrinho de compras, pagamento e gestão de estoque.</p>
-            <ul class="tech-list" role="list">
-              <li class="tech">ASP.NET Core</li>
-              <li class="tech">C#</li>
-              <li class="tech">Entity Framework Core</li>
-              <li class="tech">MySQL</li>
-            </ul>
+            <p class="project-kind">Site para cliente</p>
+            <h3>Royal Barber</h3>
+            <p>Site responsivo de uma barbearia, com serviços, planos mensais e agendamento pelo WhatsApp, e painel administrativo para editar o catálogo e os preços, com login, recuperação de senha por e-mail, proteção CSRF e limite de tentativas.</p>
+            <div class="project-footer">
+              <ul class="tech-list" role="list">
+                <li class="tech">Node.js</li>
+                <li class="tech">SQLite</li>
+                <li class="tech">JavaScript</li>
+                <li class="tech">HTML e CSS</li>
+                <li class="tech">GitHub Actions</li>
+                <li class="tech">Render</li>
+              </ul>
+              <a href="https://github.com/royalbarberrec/barbearia" class="btn btn-secondary btn-github" target="_blank" rel="noopener">Ver código<span class="sr-only"> do projeto Royal Barber</span></a>
+            </div>
           </div>
         </article>
 
         <article class="project-card">
           <div class="project-info">
-            <p class="project-kind">Freelancer (PJ)</p>
-            <h3>Sites para 6 clientes</h3>
-            <p>Sites para barbearias, supermercados, escolas, creches e lojas de roupas, com deploy e hospedagem em Render, HostGator e KingHost.</p>
-            <ul class="tech-list" role="list">
-              <li class="tech">Deploy</li>
-              <li class="tech">Render</li>
-              <li class="tech">HostGator</li>
-              <li class="tech">KingHost</li>
-            </ul>
+            <p class="project-kind">Site no ar</p>
+            <h3>ValDev</h3>
+            <p>Site da ValDev, marca com que desenvolvo sites e sistemas como freelancer.</p>
+            <div class="project-visual" aria-hidden="true"><svg class="valdev-mark"><use href="#icon-valdev"></use></svg></div>
+            <div class="project-footer">
+              <a href="https://valdev.com.br/" class="btn btn-secondary" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#icon-external"></use></svg>Visitar valdev.com.br</a>
+            </div>
           </div>
         </article>
 
@@ -352,7 +360,7 @@
           </a>
         </li>
         <li>
-          <a class="contact-item" href="https://www.linkedin.com/in/cleiton-keliton" target="_blank" rel="noopener noreferrer">
+          <a class="contact-item" href="https://www.linkedin.com/in/cleiton-keliton/" target="_blank" rel="noopener noreferrer">
             <span class="contact-icon contact-icon-linkedin" aria-hidden="true"></span>
             <span><span class="contact-label">LinkedIn</span><span class="contact-value">linkedin.com/in/cleiton-keliton</span></span>
           </a>
@@ -399,7 +407,7 @@
     <p class="footer-tagline">Desenvolvedor .NET · C# · ASP.NET Core · React</p>
     <ul class="footer-links" role="list">
       <li><a href="https://github.com/cleitonkeliton" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/cleiton-keliton" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://www.linkedin.com/in/cleiton-keliton/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
       <li><a href="https://api.whatsapp.com/send?phone=5581992938376" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
       <li><a href="mailto:cleitonkeliton.s@gmail.com?subject=Contato%20via%20Portf%C3%B3lio&amp;body=Ol%C3%A1%2C%20Cleiton!%20Gostaria%20de%20entrar%20em%20contato%20com%20voc%C3%AA.">Gmail</a></li>
     </ul>
