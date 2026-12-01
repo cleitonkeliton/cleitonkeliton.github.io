@@ -172,7 +172,8 @@ function initScrollSpy() {
     [...document.querySelectorAll('#nav-list a[href^="#"]')].map((link) => [link.getAttribute('href').slice(1), link]),
   );
 
-  // Considera "atual" a seção que cruza a faixa central da tela.
+  // Considera "atual" a seção que cruza a faixa central da tela. Seções sem link
+  // no menu (como o topo) apenas limpam o destaque.
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
@@ -181,10 +182,7 @@ function initScrollSpy() {
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
 
-  links.forEach((_, id) => {
-    const section = document.getElementById(id);
-    if (section) observer.observe(section);
-  });
+  document.querySelectorAll('main > section[id]').forEach((section) => observer.observe(section));
 }
 
 /* ---------- Formulário de contato (Formspree) ---------- */
