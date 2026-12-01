@@ -10,7 +10,7 @@ Site pessoal com apresentação, habilidades, projetos e currículo.
 
 - Apresentação e "Sobre mim" alinhados ao currículo
 - Experiência profissional, formação acadêmica, cursos e certificações e idiomas
-- Habilidades (competências do currículo) e projetos com link para o código
+- Competências do currículo, com destaque para a stack .NET, e projetos com código no GitHub e site no ar
 - Currículo em PDF para visualizar ou baixar
 - Dados de contato (e-mail, WhatsApp, LinkedIn, GitHub, localização) e formulário enviado pelo [Formspree](https://formspree.io)
 - Tema claro e escuro: segue o sistema operacional até o visitante escolher, e a escolha fica salva
@@ -53,7 +53,3 @@ Depois abra http://localhost:8000 no navegador.
 ## Publicação
 
 O GitHub Pages publica automaticamente o conteúdo da branch `main`.
-
-## Créditos
-
-Ícones das tecnologias: [Font Awesome Free](https://fontawesome.com) (licença CC BY 4.0).
