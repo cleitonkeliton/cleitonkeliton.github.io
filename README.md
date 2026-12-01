@@ -8,9 +8,11 @@ Site pessoal com apresentação, habilidades, projetos e currículo.
 
 ## O que tem no site
 
-- Apresentação, "Sobre mim", habilidades e projetos com link para o código
+- Apresentação e "Sobre mim" alinhados ao currículo
+- Experiência profissional, formação acadêmica e cursos e certificações
+- Habilidades e projetos com link para o código
 - Currículo em PDF para visualizar ou baixar
-- Formulário de contato enviado pelo [Formspree](https://formspree.io)
+- Dados de contato (e-mail, WhatsApp, LinkedIn, localização) e formulário enviado pelo [Formspree](https://formspree.io)
 - Tema claro e escuro: segue o sistema operacional até o visitante escolher, e a escolha fica salva
 - Layout responsivo, do celular ao desktop
 
