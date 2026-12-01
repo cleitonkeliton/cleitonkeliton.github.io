@@ -647,9 +647,25 @@ main h2::after {
   color: var(--accent);
 }
 
-.timeline-list strong {
-  color: var(--heading);
-  font-weight: 600;
+/* Cargos empilhados na linha do tempo */
+.timeline {
+  display: grid;
+  gap: var(--space-md);
+}
+
+/* Etiqueta para cargos em andamento */
+.badge {
+  display: inline-block;
+  padding: 0.05rem 0.55rem;
+  color: var(--accent-strong);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  vertical-align: 0.1em;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-full);
 }
 
 .course-list {
@@ -676,6 +692,14 @@ main h2::after {
   color: var(--accent-strong);
 }
 
+.language-list li {
+  display: block;
+}
+
+.language-list strong {
+  color: var(--heading);
+}
+
 /* Habilidades */
 .skills {
   background: var(--bg);
@@ -683,7 +707,7 @@ main h2::after {
 
 .skill-groups {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
   gap: var(--space-lg);
   max-width: var(--container);
   margin: 0 auto;
@@ -928,6 +952,10 @@ a.contact-item:hover {
 
 .contact-icon-linkedin {
   --icon: var(--icon-linkedin);
+}
+
+.contact-icon-github {
+  --icon: var(--icon-github);
 }
 
 .contact-icon-pin {
